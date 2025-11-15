@@ -1,0 +1,7 @@
+vendor/
+node_modules/
+.git
+.env
+.env.local
+.DS_Store
+.next
