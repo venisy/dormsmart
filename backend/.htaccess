@@ -1,0 +1,13 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    
+    # If the request is not for an existing file
+    RewriteCond %{REQUEST_FILENAME} !-f
+    # If the request is not for an existing directory
+    RewriteCond %{REQUEST_FILENAME} !-d
+    
+    # Rewrite all requests to index.php
+    RewriteRule ^api/(.*)$ index.php [QSA,L]
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>

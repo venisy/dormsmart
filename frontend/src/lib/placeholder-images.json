@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "landing-hero",
+      "description": "A modern and welcoming university campus building.",
+      "imageUrl": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=2070&auto=format&fit=crop",
+      "imageHint": "university campus"
+    },
+    {
+      "id": "admin-avatar",
+      "description": "Avatar for the default admin user.",
+      "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjA4MjI4ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "student-avatar-1",
+      "description": "Avatar for the first student.",
+      "imageUrl": "https://images.unsplash.com/photo-1544717305-2782549b5136?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYwODI3NDkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "student-avatar-2",
+      "description": "Avatar for the second student.",
+      "imageUrl": "https://images.unsplash.com/photo-1517256673644-36ad11246d21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdHVkZW50JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYwODI3NDkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "dorm-nova",
+      "description": "Image for the 'Nova' dormitory.",
+      "imageUrl": "https://images.unsplash.com/photo-1461695008884-244cb4543d74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzYwODMwMTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "dorm-futura",
+      "description": "Image for the 'Futura' dormitory.",
+      "imageUrl": "https://images.unsplash.com/photo-1721898944099-f6187c140845?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdHVkeSUyMHNwYWNlfGVufDB8fHx8MTc2MDgzMzk1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "study space"
+    },
+    {
+      "id": "default-dorm",
+      "description": "Default image for a new dormitory.",
+      "imageUrl": "https://images.unsplash.com/photo-1628447658064-1017b844563e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YnVpbGRpbmclMjBleHRlcmlvcnxlbnwwfHx8fDE3NjA3NTY4NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "building exterior"
+    },
+    {
+      "id": "logo",
+      "description": "Application logo.",
+      "imageUrl": "/logo.png",
+      "imageHint": "logo"
+    }
+  ]
+}
